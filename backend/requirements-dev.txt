@@ -1,7 +1,7 @@
-pytest>=8
+pytest>=9.2.0
 
 # lint 门禁（CI 与 pre-commit 共用同一版本，规则见仓库根 ruff.toml）
-ruff==0.17.5
+ruff==0.17.6
 pytest-cov>=5
 
 # ── 结构门禁（.github/workflows/quality.yml，统一入口 scripts/quality_gate.py）
